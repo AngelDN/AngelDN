@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there I'm José Angel Diaz Nayotl
 
-<!--
-**AngelDN/AngelDN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Junior QA Tester** with a background in Computer Science Engineering and a passion for breaking things to understand how they work.
 
-Here are some ideas to get you started:
+- I’m currently building a **QA portfolio** focused on manual testing and bug reporting.
+- I’m learning more about **test case design** and **bug tracking tools**.
+- I’m looking for my first opportunity as a **Junior QA Tester** or **Game Tester**.
+- Based in Mexico, open to **remote, hybrid, or on-site** roles and **relocation**.
+- Spanish (Native) | English (B2)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### My QA & Technical Toolbox
+- **Testing:** Manual Testing, Test Case Design (basic), Bug Logging
+- **Programming:** C#, C++, Python, Java
+- **Game Engine:** Unity (basic)
+- **Tools:** Git, GitHub, Linux (Ubuntu, Kali)
+
+---
+
+### My QA Portfolio Project
+[Link to your QA-Portfolio repository once created]
