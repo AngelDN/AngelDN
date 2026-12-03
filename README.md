@@ -1,3 +1,5 @@
+Connect with me: https://www.linkedin.com/in/jose-angel-diaz-nayotl-31791b304
+
 ### Hi there I'm José Angel Diaz Nayotl
 
 **Aspiring Junior QA Tester** with a background in Computer Science Engineering and a passion for breaking things to understand how they work.
